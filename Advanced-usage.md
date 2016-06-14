@@ -1,1 +1,2 @@
-If you wish, you can write your own visualiser, extending the abstract Visualiser and then registering it using VisualiserRegistry.register_visualiser. Through parent constructor each visualiser gets an instance of xml.etree.cElementTree.ElementTree representing the database. You need to write your own run method, which returns GeoJSON.
+If you wish, you can write your own visualiser, extending the abstract class Visualiser and then registering it using VisualiserRegistry.register_visualiser. Each visualiser gets an instance of xml.etree.cElementTree.ElementTree representing the database through Visualiser's constructor. You need to write your own run method, which returns GeoJSON.
+Your visualisation will then be visible in the Viewer.
