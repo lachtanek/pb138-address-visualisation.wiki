@@ -1,0 +1,5 @@
+Before you are able to generate visualisations, you are going to have to acquire data from [RÚIAN](http://vdp.cuzk.cz/). This can be done automatically by running `download_and_parse.py`. The result will be saved to `resources/db.xml`. The process, however, takes quite a lot of time so we have included a preprocessed database in the repository, for your convenience.
+
+Visualisations itself are generated using `visualise.py`. The script will load the database and run each visualiser saving its output to `resources/visualisations`.
+
+If you want to view the visualisations you will have to access the viewer through HTTP protocol. (Most browsers do not allow opening the files from `file` protocol.) You can spawn one simply by running `python3 -m http.server` in the repository root, the viewer will then be accessible on <http://localhost:8000/viewer/>.
